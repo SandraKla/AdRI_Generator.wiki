@@ -4,6 +4,14 @@ Welcome to the Age-dependent-Reference-Intervals_Generator wiki!
 library(shiny)
 runApp("app.R")
 ```
+## Packages 
+
+* DT: Version 0.11
+* shiny: Version 1.4.0
+
+## R-Version
+
+R version 3.6.1 (Action of the Toes)
 
 ## References
 
