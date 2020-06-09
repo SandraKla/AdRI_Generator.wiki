@@ -4,7 +4,11 @@ Welcome to the Age-dependent-Reference-Intervals_Generator wiki!
 library(shiny)
 runApp("app.R")
 ```
-The generated data can be downloaded and can be used in the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals), see also the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator).
+This Shiny App is a generator to create age-dependent data from biomarkers. The generated data can be downloaded and can be used in [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals), see also the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator). 
+
+Available are following distributions: Normal-Distribution (`NO`), Log-Normal-Distribution (`LOGNO`), Box-Cox Cole and Green Distribution (`BCCG`), Box-Cox t Distribution (`BCT`) and Box-Cox Power Exponential Distribution (`BCPE`). The parameters μ (Mean), σ (Variance), ν (Skewness) and τ (Kurtosis) are changing over the time with a linear or an exponentially function. The linear function is:  `y = m*x + b` and the exponentially `y = a*e^(x*b)`. 
+
+Or data can be generated with given reference intervals, use for this the Template _Percentile_Table_Template.csv_. </p>
 
 ## Packages 
 
