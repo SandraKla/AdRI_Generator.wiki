@@ -4,6 +4,8 @@ Welcome to the Age-dependent-Reference-Intervals_Generator wiki!
 library(shiny)
 runApp("app.R")
 ```
+The generated data can be downloaded and can be used in the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals), see also the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator).
+
 ## Packages 
 
 * DT: Version 0.11
