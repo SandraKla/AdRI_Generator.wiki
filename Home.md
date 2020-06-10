@@ -19,6 +19,10 @@ Or data can be generated with given reference intervals, use for this the Templa
 
 R version 3.6.1 (Action of the Toes)
 
+## Contact
+
+Please contact the developer under the Email-adress: _sandrakla97@web.de_, if you have any questions or problems.
+
 ## References
 
 Zierk J, Hirschmann J, Toddenroth D, et al. Next-generation reference intervals for pediatric hematology. Clin Chem Lab Med. 2019;57(10):1595‐1607. [10.1515/cclm-2018-1236](https://doi.org/10.1515/cclm-2018-1236)
