@@ -1,23 +1,21 @@
 Welcome to the Age-dependent-Reference-Intervals_Generator wiki!
 
-```bash
-library(shiny)
-runApp("app.R")
-```
-This Shiny App is a generator to create age-dependent data from biomarkers. The generated data can be downloaded and can be used in [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals), see also the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator). 
+This Shiny App is a generator to create age-dependent data from different analytes. The generated data can be downloaded and can be used in [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals), see also the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator). 
 
 Available are following distributions: Normal-Distribution (`NO`), Log-Normal-Distribution (`LOGNO`), Box-Cox Cole and Green Distribution (`BCCG`), Box-Cox t Distribution (`BCT`) and Box-Cox Power Exponential Distribution (`BCPE`). The parameters μ (Mean), σ (Variance), ν (Skewness) and τ (Kurtosis) are changing over the time with a linear or an exponentially function. The linear function is:  `y = m*x + b` and the exponentially `y = a*e^(x*b)`. 
 
-Or data can be generated with given reference intervals, use for this the Template _Percentile_Table_Template.csv_. </p>
+Negative values are deleted automatically. The generator determines that "Generator" is saved as the station and that all values ​​are unique and have none gender. To add ill patient and factor can be added to μ (only by Normal-Distribution) and a 
+percentage for sick patients.
 
-## Packages 
+Normally distributed data can be generated with given reference intervals (Data for the refernce intervals must be from normally distributed analytes!), use for this the Template _Percentile_Table_Template.csv_. The used formula to calulate µ and σ is: _(Q97.5 - Q2.5)/σ = (pnorm(97.5)-pnorm(2.5))/1_ and _µ <-RI +- 1.96*σ_. The data is plotted and smoothed with the function `smooth.spline()`.
 
-* DT: Version 0.11
-* shiny: Version 1.4.0
+## Versions 
 
-## R-Version
+* **R**: Version 3.6.1 (_Action of the Toes_)
+***
 
-R version 3.6.1 (Action of the Toes)
+* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11
+* [shiny](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0
 
 ## Contact
 
