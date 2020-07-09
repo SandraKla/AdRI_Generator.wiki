@@ -1,4 +1,5 @@
 **Welcome to the Age-dependent-Reference-Intervals Generator Wiki!**
+<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/Logo.svg" width="225px" height="150px" align="right"/>
 
 This Shiny App is a generator to create age-dependent data from different analytes. The generated data can be downloaded and can be used in the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals), see also the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator). 
 
@@ -10,9 +11,7 @@ Normally distributed data can be generated with given reference intervals (data 
 
 ## Versions 
 
-* **R**: Version 3.6.1 (_Action of the Toes_)
-***
-
+* [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
 * [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11
 * [shiny](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0
 * [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html): Version 5.1-6  
