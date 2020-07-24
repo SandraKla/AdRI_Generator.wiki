@@ -1,5 +1,5 @@
 **Welcome to the Age-dependent-Reference-Intervals Generator Wiki!**
-<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals/blob/master/Logo.svg" width="225px" height="150px" align="right"/>
+<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/Logo.svg" width="225px" height="150px" align="right"/>
 
 This Shiny App is a generator to create age-dependent data from different analytes. The generated data can be downloaded and can be used in the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals), see also the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator). 
 
