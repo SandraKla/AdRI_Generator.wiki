@@ -25,3 +25,5 @@ Please contact the developer under the Email-adress: _sandrakla97@web.de_, if yo
 Zierk J, Hirschmann J, Toddenroth D, et al. Next-generation reference intervals for pediatric hematology. Clin Chem Lab Med. 2019;57(10):1595‐1607. [10.1515/cclm-2018-1236](https://doi.org/10.1515/cclm-2018-1236)
 
 Zierk J, Arzideh F, Rechenauer T, et al. Age- and sex-specific dynamics in 22 hematologic and biochemical analytes from birth to adolescence. Clin Chem. 2015;61(7):964‐973. [10.1373/clinchem.2015.239731](https://doi.org/10.1373/clinchem.2015.239731)
+
+Hoffmann, G., Klawonn, F., Lichtinghagen, R., & Orth, M. (2017). Der zlog-Wert als Basis für die Standardisierung von Laborwerten, Journal of Laboratory Medicine, 41(1), 23-32. [https://doi.org/10.1515/labmed-2016-0087](https://doi.org/10.1515/labmed-2016-0087)
