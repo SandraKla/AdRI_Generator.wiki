@@ -1,13 +1,14 @@
 **Welcome to the Age-dependent-Reference-Intervals Generator Wiki!**
 <img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/Logo.svg" width="225px" height="150px" align="right"/>
 
-This Shiny App is a generator to create age-dependent data from different analytes. The generated data can be downloaded and can be used in the Shiny App [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals), see also the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator). 
+This Shiny App is a generator for creating age-dependent analyt-data. The generated data can be downloaded and used in the Shiny App **AdRI** [Age-dependent-Reference-Intervals](https://github.com/SandraKla/Age-dependent-Reference-Intervals) (see the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Data-from-Generator)). 
 
-Available are following distributions: Normal-Distribution (`NO`), Log-Normal-Distribution (`LOGNO`), Box-Cox Cole and Green Distribution (`BCCG`), Box-Cox t Distribution (`BCT`) and Box-Cox Power Exponential Distribution (`BCPE`). The parameters μ (Mean), σ (Variance), ν (Skewness) and τ (Kurtosis) are changing over the time with a linear or an exponential function. The linear function is:  `y = m*x + b` and the exponentially `y = a*e^(x*b)`. 
+Available are the following distributions: Normal-Distribution (`NO`), Log-Normal-Distribution (`LOGNO`), Box-Cox Cole & Green Distribution (`BCCG`), Box-Cox t-Distribution (`BCT`) and Box-Cox Power Exponential Distribution (`BCPE`). The parameters μ (Mean), σ (Variance), ν (Skewness) and τ (Kurtosis) are changing over the patient age with a linear or an exponential function. The linear function is:  `y = m*x + b` and the exponential `y = a*e^(x*b)`. 
 
-Negative values are deleted automatically. The generator determines that "Generator" is saved as the station and that all values ​​are unique and have none gender. To add ill patient and factor can be added to μ (only by Normal-Distribution) and a percentage for pathological cases.
+The data can be downloaded as a CSV file. Negative values are deleted automatically. The generator save "Generator" as the station and determines that all values ​​are unique and have no gender. To add pathological cases (only by Normal-Distribution) a factor can be added to μ.
 
-Normally distributed data can be generated with given reference intervals (data for the reference intervals must be from normally distributed analytes!), use for this the Template: _Percentile_Table_Template.csv_. The used formula to calculate µ and σ is: `(Q97.5 - Q2.5)/σ = (pnorm(97.5)-pnorm(2.5))/1` and `µ <-RI +- 1.96*σ`.
+Normally distributed data can be generated with given reference intervals (Data for the reference intervals must be from normally distributed analytes!). Use the Template [_Percentile_Table_Template.csv_](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/data/Percentile_Table_Template.csv) for this. The formula to calculate µ and σ is (Lower and upper reference
+limits LL and UL): `µ = (LL + UL)/2` and `σ = (UL - LL)/3.92`
 
 ## Versions 
 
@@ -18,7 +19,7 @@ Normally distributed data can be generated with given reference intervals (data 
 
 ## Contact
 
-Please contact the developer under the Email-adress: _sandrakla97@web.de_, if you have any questions or problems.
+Please contact the developer under the email address _sandrakla97@web.de_ if you have any questions or problems.
 
 ## References
 
