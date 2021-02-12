@@ -9,14 +9,18 @@ The linear function is:  `y = m*x + b` and the exponential `y = a*e^(x*b)`.
 
 The data can be downloaded as a CSV file. Negative values are deleted automatically. The generator save "Generator" as the stations-name and determines that all values ​​are unique and have no gender. To add pathological cases (only by Normal-Distribution) a factor can be added to μ.
 
+<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/shiny_generator.png"/>
+
 Normally distributed data can be generated with given reference intervals (Data for the reference intervals must be from normally distributed analytes!). Use the Template [_Percentile_Table_Template.csv_](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/data/Percentile_Table_Template.csv) for this. The formula to calculate µ and σ is: `µ = (LL + UL)/2` and `σ = (UL - LL)/3.92` (Lower and upper reference limits LL and UL).
+
+<img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/shiny_percentile.png"/>
  
 ## Versions 
 
-* [R](https://www.r-project.org): Version 3.6.1 (_Action of the Toes_)
-* [DT](https://cran.r-project.org/web/packages/DT/index.html): Version 0.11 | 0.13 | 0.15
-* [shiny](https://cran.r-project.org/web/packages/shiny/index.html): Version 1.4.0 | 1.4.0.2
-* [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html): Version 5.1-6  
+* [R](https://www.r-project.org) ≥ Version 3.6.1 (_Action of the Toes_)
+* [DT](https://cran.r-project.org/web/packages/DT/index.html) ≥ 0.11
+* [shiny](https://cran.r-project.org/web/packages/shiny/index.html) ≥ 1.4.0
+* [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html) ≥ 5.1-6  
 
 ## Contact
 
