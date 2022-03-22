@@ -25,7 +25,7 @@ Normally distributed data can be generated with given reference intervals (Data 
 ## Contact
 
 You are welcome to:
-- Submit suggestions and Bugs at: https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/issues
+- Submit suggestions and bugs at: https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/issues
 - Make a pull request on: https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/pulls
 
 ## References
