@@ -11,20 +11,22 @@ The data can be downloaded as a CSV file. Negative values are deleted automatica
 
 <img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/shiny_generator.png"/>
 
-Normally distributed data can be generated with given reference intervals (Data for the reference intervals must be from normally distributed analytes!). Use the Template [_Percentile_Table_Template.csv_](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/data/Percentile_Table_Template.csv) for this. The formula to calculate µ and σ is: `µ = (LL + UL)/2` and `σ = (UL - LL)/3.92` (Lower and upper reference limits LL and UL).
+Normally distributed data can be generated with given reference intervals (Data for the reference intervals must be from normally distributed analytes!). Use the [Percentile_Table_Template.csv](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/data/Percentile_Table_Template.csv) as template for this. The formula to calculate µ and σ is: `µ = (LL + UL)/2` and `σ = (UL - LL)/3.92` (Lower and upper reference limits LL and UL).
 
 <img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/shiny_percentile.png"/>
  
 ## Versions 
 
-* [R](https://www.r-project.org) ≥ Version 3.6.1 (_Action of the Toes_)
-* [DT](https://cran.r-project.org/web/packages/DT/index.html) ≥ 0.11
-* [shiny](https://cran.r-project.org/web/packages/shiny/index.html) ≥ 1.4.0
-* [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html) ≥ 5.1-6  
+* [R](https://www.r-project.org) ≥ 4.1.2
+* [DT](https://cran.r-project.org/web/packages/DT/index.html) ≥ 0.21
+* [shiny](https://cran.r-project.org/web/packages/shiny/index.html) ≥ 1.7.1
+* [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html) ≥ 5.4-1  
 
 ## Contact
 
-Please contact the developer under the email address _sandrakla97@web.de_ if you have any questions or problems.
+You are welcome to:
+- Submit suggestions and Bugs at: https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/issues
+- Make a pull request on: https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/pulls
 
 ## References
 
