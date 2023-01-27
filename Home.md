@@ -1,7 +1,7 @@
 **Welcome to the Age-dependent-Reference-Intervals Generator Wiki!**
 <img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/Logo.svg" width="225px" height="150px" align="right"/>
 
-This Shiny App is a generator for creating age-dependent analyt-data. The generated data can be downloaded and used in the Shiny App [**AdRI**](https://github.com/SandraKla/Age-dependent-Reference-Intervals) (See the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Dataset#adri-generator)).
+This Shiny App is a generator for creating age-dependent analyt-data. The generated data can be downloaded and used in the Shiny App [**AdRI**](https://github.com/SandraKla/Age-dependent-Reference-Intervals) (See the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generator-Dataset)).
 
 Available are the following distributions: Normal-Distribution (`NO`), Log-Normal-Distribution (`LOGNO`), Box-Cox Cole & Green Distribution (`BCCG`), Box-Cox _t_-Distribution (`BCT`) and Box-Cox Power Exponential Distribution (`BCPE`). The parameters μ (Mean), σ (Variance), ν (Skewness) and τ (Kurtosis) are changing over the patient age with a linear or an exponential function. 
 
