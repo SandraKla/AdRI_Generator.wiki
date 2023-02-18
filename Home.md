@@ -1,7 +1,7 @@
 **Welcome to the Age-dependent-Reference-Intervals Generator Wiki!**
 <img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/Logo.svg" width="225px" height="150px" align="right"/>
 
-This Shiny App is a generator for creating age-dependent analyt-data. The generated data can be downloaded and used in the Shiny App [**AdRI**](https://github.com/SandraKla/Age-dependent-Reference-Intervals) (See the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Generator-Dataset)).
+This Shiny App is a generator for creating age-dependent analyt-data. The generated data can be downloaded and used in the Shiny App [**AdRI**](https://github.com/SandraKla/Age-dependent-Reference-Intervals) (See the [Wiki](https://github.com/SandraKla/Age-dependent-Reference-Intervals/wiki/Dataset-from-AdRI-Generator)).
 
 Available are the following distributions: Normal-Distribution (`NO`), Log-Normal-Distribution (`LOGNO`), Box-Cox Cole & Green Distribution (`BCCG`), Box-Cox _t_-Distribution (`BCT`) and Box-Cox Power Exponential Distribution (`BCPE`). The parameters μ (Mean), σ (Variance), ν (Skewness) and τ (Kurtosis) are changing over the patient age with a linear or an exponential function. 
 
@@ -11,7 +11,7 @@ The data can be downloaded as a CSV file. Negative values are deleted automatica
 
 <img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/shiny_generator.png"/>
 
-Normally distributed data can be generated with given reference intervals (Data for the reference intervals must be from normally distributed analytes!). Use the [Percentile_Table_Template.csv](https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/data/Percentile_Table_Template.csv) as template for this. The formula to calculate µ and σ is: `µ = (LL + UL)/2` and `σ = (UL - LL)/3.92` (Lower and upper reference limits LL and UL).
+Normally distributed data can be generated with given reference intervals (Data for the reference intervals must be from normally distributed analytes!). Use the [Percentile_Table_Template.csv](https://github.com/SandraKla/AdRI_Generator/blob/master/data/Percentile_Table_Template.csv) as template for this. The formula to calculate µ and σ is: `µ = (LL + UL)/2` and `σ = (UL - LL)/3.92` (Lower and upper reference limits LL and UL).
 
 <img src="https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/blob/master/www/shiny_percentile.png"/>
  
@@ -25,8 +25,8 @@ Normally distributed data can be generated with given reference intervals (Data 
 ## Contact
 
 You are welcome to:
-- Submit suggestions and bugs at: https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/issues
-- Make a pull request on: https://github.com/SandraKla/Age-dependent-Reference-Intervals_Generator/pulls
+- Submit suggestions and bugs at: https://github.com/SandraKla/AdRI_Generator/issues
+- Make a pull request on: https://github.com/SandraKla/AdRI_Generator/pulls
 
 ## References
 
