@@ -20,7 +20,8 @@ Normally distributed data can be generated with given reference intervals (Data 
 * [R](https://www.r-project.org) ≥ 4.1.2
 * [DT](https://cran.r-project.org/web/packages/DT/index.html) ≥ 0.21
 * [shiny](https://cran.r-project.org/web/packages/shiny/index.html) ≥ 1.7.1
-* [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html) ≥ 5.4-1  
+* [shinydashboard](https://cran.r-project.org/web/packages/shinydashboard/index.html) ≥ 0.7.2
+* [gamlss](https://cran.r-project.org/web/packages/gamlss/index.html) ≥ 5.4-1 
 
 ## Contact
 
